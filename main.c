@@ -158,7 +158,6 @@ long OPTIONS(const char* url) {
 
     if (result == CURLE_OK) {
         curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &status);
-        printf("\nStatus: %ld\n", status);
     } else {
         printf("Error: %s\n", curl_easy_strerror(result));
     }
